@@ -39,7 +39,7 @@ A repo collecting information about anime games made with Unity.
 | [晴空之下](Info/qkzx/qkzx.md) | 2021.3.33f1c1 | FakeHeader | HybridCLR&toLua | |
 | [Ergosum](Info/Ergosum/Ergosum.md) | 2022.3.20f1 | | | | |
 | [咏月风雅](Info/yyfy/yyfy.md) | 2019.4.26f1c1 | [more](Info/yyfy/yyfy.md#部分文件加密) | Xlua | |
-| [蓝色星原：旅谣](Info/AzurPromilia/AzurPromilia.md) | 2022.3.52f1 | [UnityCN](Info/UnityCN/UnityCN.md) | HybridCLR&Xlua | |
+| [蓝色星原：旅谣](Info/AzurPromilia/AzurPromilia.md) | 2022.3.52f1 | [UnityCN](Info/UnityCN/UnityCN.md) & multipleBundle | HybridCLR&Xlua | |
 | [火环](Info/hh/hh.md) | 2021.3.44f1c1 | [xor](Info/hh/hh.md#AssetBundle加密) | HybridCLR | FairGuard |
 
 备注：
